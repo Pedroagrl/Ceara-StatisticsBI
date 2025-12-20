@@ -1,4 +1,4 @@
-# Sports Analytics – Análise de Performance dos Jogadores do Ceará SC ⚫⚪
+# Sports Analytics – Análise de Performance dos Jogadores do Ceará SC
 
 Este projeto tem como foco a aplicação de **Análise de Dados e Business Intelligence no contexto esportivo**, utilizando dados estatísticos individuais dos jogadores do Ceará Sporting Club ao longo do Campeonato Brasileiro.
 
@@ -74,6 +74,10 @@ As análises foram desenvolvidas com base nas seguintes variáveis:
 - Passes progressivos  
 - Recepções progressivas  
 
+<p align="center">
+  <img src="assets/img3.png" width="700">
+</p>
+
 ---
 
 ## 📈 Dashboards Desenvolvidos
@@ -95,11 +99,7 @@ As análises foram desenvolvidas com base nas seguintes variáveis:
 ## 🖼️ Preview dos Dashboards
 
 <p align="center">
-  <img src="assets/img1.png" width="900">
+  <img src="assets/img1.png" width="600">
 </p>
 
-<p align="center">
-  <img src="assets/img2.png" width="900">
-</p>
 
-> D
