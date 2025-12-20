@@ -1,94 +1,107 @@
-# Análise de Dados Aplicada ao Futebol – Ceará SC ⚫⚪
+# Sports Analytics – Análise de Performance dos Jogadores do Ceará SC ⚫⚪
 
-Este projeto tem como objetivo desenvolver **dashboards interativos no Power BI** a partir da análise de dados estatísticos dos **jogadores do Ceará Sporting Club** no Campeonato Brasileiro.
+Este projeto tem como foco a aplicação de **Análise de Dados e Business Intelligence** no contexto esportivo, utilizando dados estatísticos individuais dos jogadores do Ceará Sporting Club ao longo do Campeonato Brasileiro.
 
-A ideia central do projeto é utilizar dados públicos para entender o desempenho individual dos atletas e levantar hipóteses sobre **possíveis fragilidades coletivas** que podem ter impactado negativamente o rendimento da equipe ao longo da temporada, culminando no rebaixamento.
-
-O projeto percorre todas as etapas do processo de **Análise de Dados**, incluindo coleta, limpeza, padronização, modelagem e visualização das informações, com foco em **Sports Analytics**.
+O objetivo principal é estruturar um pipeline analítico que permita **avaliar performance individual, participação em jogo e contribuição ofensiva**, fornecendo insumos quantitativos para a identificação de padrões, gargalos e hipóteses relacionadas ao desempenho coletivo da equipe durante a temporada.
 
 ---
 
-## 🎯 Objetivo do Projeto
+## 📌 Contexto Analítico
 
-- Analisar o desempenho individual dos jogadores do Ceará SC  
-- Avaliar participação em jogos, tempo em campo e contribuição ofensiva  
-- Explorar métricas tradicionais e métricas avançadas de performance  
-- Desenvolver dashboards claros e interativos para apoio à tomada de decisão  
+O rebaixamento do Ceará SC para a Série B motivou a análise dos dados sob a ótica individual dos atletas, buscando compreender, a partir de métricas objetivas, **quais aspectos de desempenho podem ter impactado negativamente os resultados esportivos**.
 
----
-
-## 🗂️ Coleta e Preparação dos Dados
-
-- **Coleta dos Dados:**  
-  Os dados foram coletados a partir de fontes públicas online, contendo estatísticas individuais dos jogadores que atuaram pelo Ceará SC no Campeonato Brasileiro.
-
-- **Tratamento e Padronização:**  
-  Utilização de **Excel e Power Query** para limpeza dos dados, correção de acentuação, padronização de idioma, ajustes de formatação numérica e organização das colunas.
-
-- **Modelagem dos Dados:**  
-  Estruturação do modelo de dados no Power BI para garantir consistência, melhor desempenho e facilidade de análise.
+O projeto não se propõe a conclusões determinísticas, mas sim à **geração de hipóteses orientadas por dados**, apoiando análises futuras e processos decisórios baseados em evidências.
 
 ---
 
-## 📊 Variáveis e Métricas Analisadas
+## 🔄 Pipeline de Dados (ETL)
 
-Os dados utilizados no projeto incluem:
+### 1. Coleta
+- Extração de dados estatísticos a partir de fontes públicas online.
+- Escopo restrito exclusivamente aos **jogadores que atuaram pelo Ceará SC** no Campeonato Brasileiro.
 
-- Jogador  
-- Nacionalidade  
-- Posição  
-- Idade  
-- Jogos disputados  
-- Jogos como titular  
-- Minutos jogados  
-- Minutos por partida (90 min)  
-- Gols  
-- Assistências  
-- Gols + Assistências  
-- Gols (exceto pênaltis)  
-- Gols de pênalti  
-- Pênaltis cobrados  
-- Cartões amarelos  
-- Cartões vermelhos  
-- Gols esperados (**xG**)  
-- Assistências esperadas (**xA**)  
-- Conduções progressivas  
-- Passes progressivos  
-- Recepções progressivas  
+### 2. Transformação e Limpeza
+- Padronização de idioma e nomenclaturas.
+- Tratamento de inconsistências, valores ausentes e duplicidades.
+- Correção de formatação numérica (pontos, vírgulas e unidades).
+- Normalização de colunas categóricas e métricas numéricas.
+
+Ferramentas utilizadas:
+- **Excel**
+- **Power Query**
+
+### 3. Modelagem
+- Estruturação do modelo de dados no Power BI visando:
+  - Integridade das métricas
+  - Redução de redundância
+  - Facilidade de expansão analítica
+  - Melhor desempenho das visualizações
+
+---
+
+## 📊 Métricas e Variáveis Analisadas
+
+As análises foram desenvolvidas com base nas seguintes variáveis:
+
+### Perfil do Jogador
+- Nome
+- Nacionalidade
+- Posição
+- Idade
+
+### Participação em Jogo
+- Jogos disputados
+- Jogos como titular
+- Minutos jogados
+- Minutos por partida (90 min)
+
+### Produção Ofensiva
+- Gols
+- Assistências
+- Gols + Assistências
+- Gols (exceto pênaltis)
+- Gols de pênalti
+- Pênaltis cobrados
+
+### Disciplina
+- Cartões amarelos
+- Cartões vermelhos
+
+### Métricas Avançadas
+- Gols esperados (**xG**)
+- Assistências esperadas (**xA**)
+- Conduções progressivas
+- Passes progressivos
+- Recepções progressivas
 
 ---
 
 ## 📈 Dashboards Desenvolvidos
 
-- **Dashboard Geral de Performance:**  
-  Visão consolidada dos jogadores, destacando tempo em campo, participação ofensiva e disciplina.
+- **Visão Geral de Performance Individual**  
+  Consolidação de métricas de participação, tempo em campo e contribuição ofensiva.
 
-- **Análise de Produção Ofensiva:**  
-  Avaliação de gols, assistências, participação em gols e comparação com métricas esperadas (xG e xA).
+- **Eficiência Ofensiva**  
+  Comparação entre produção real (gols e assistências) e métricas esperadas (xG e xA).
 
-- **Progressão e Construção de Jogadas:**  
-  Análise de conduções, passes e recepções progressivas para entender a contribuição dos atletas na progressão ofensiva.
+- **Progressão de Jogo**  
+  Análise da contribuição dos jogadores na construção e avanço das jogadas ofensivas por meio de métricas progressivas.
 
-- **Interatividade:**  
-  Dashboards com filtros por jogador, posição e métricas específicas, permitindo análises dinâmicas e personalizadas.
-
----
-
-## 🛠️ Tecnologias Utilizadas
-
-- Excel  
-- Power Query  
-- Power BI  
+- **Análise Exploratória Interativa**  
+  Filtros por jogador, posição e métricas específicas, permitindo cortes analíticos dinâmicos.
 
 ---
 
-## 💡 Considerações Finais
+## 🛠️ Stack Tecnológica
 
-Este projeto demonstra como a **Análise de Dados aplicada ao futebol** pode auxiliar na compreensão do desempenho dos jogadores, identificar padrões de jogo e levantar hipóteses sobre fatores que impactam os resultados esportivos, reforçando o uso de dados como apoio à tomada de decisão.
+- **Excel** – Pré-processamento e estruturação inicial  
+- **Power Query** – ETL e padronização  
+- **Power BI** – Modelagem, análise e visualização de dados  
 
 ---
 
-## 🔗 Repositório
+## 🔍 Considerações Analíticas
 
-Acesse o repositório completo do projeto:  
-👉 https://github.com/Pedroagrl/Ceara-StatisticsBI
+Este projeto reforça o uso de **dados como ferramenta de suporte à tomada de decisão no esporte**, evidenciando como métricas tradicionais e avançadas podem ser integradas para análise de desempenho.
+
+A abordagem utilizada é aplicável a outros contextos esportivos e pode ser expandida com novas fontes de dados, métricas defensivas, análise por posição e comparação entre temporadas.
