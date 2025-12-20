@@ -98,6 +98,24 @@ As análises foram desenvolvidas com base nas seguintes variáveis:
 - **Análise Exploratória Interativa**  
   Filtros por jogador, posição e métricas específicas, permitindo cortes analíticos dinâmicos.
 
+As análises podem ser feitas de forma interativa por jogador, posição e métricas específicas.
+
+---
+
+## Ferramentas Utilizadas
+
+- Excel  
+- Power Query  
+- Power BI  
+
+---
+
+## 💡 Considerações Finais
+
+Este projeto mostra como dados bem tratados e visualizados podem ajudar a entender melhor o desempenho de um time de futebol. A análise permite levantar hipóteses, identificar possíveis fragilidades e apoiar decisões futuras com base em dados.
+
+A estrutura utilizada pode ser facilmente adaptada para outros clubes, temporadas ou competições.
+
 ---
 
 
