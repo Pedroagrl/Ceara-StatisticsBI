@@ -102,7 +102,7 @@ As análises podem ser feitas de forma interativa por jogador, posição e métr
 
 ---
 
-## Ferramentas Utilizadas
+## 🛠️ Ferramentas Utilizadas
 
 - Excel  
 - Power Query  
