@@ -37,6 +37,10 @@ Estruturação do modelo de dados no Power BI visando:
 - Facilidade de expansão analítica  
 - Melhor desempenho das visualizações  
 
+<p align="center">
+  <img src="assets/img1.png" width="700">
+</p>
+
 ---
 
 ## 📊 Métricas e Variáveis Analisadas
@@ -95,11 +99,5 @@ As análises foram desenvolvidas com base nas seguintes variáveis:
   Filtros por jogador, posição e métricas específicas, permitindo cortes analíticos dinâmicos.
 
 ---
-
-## 🖼️ Preview dos Dashboards
-
-<p align="center">
-  <img src="assets/img1.png" width="600">
-</p>
 
 
